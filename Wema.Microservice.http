@@ -1,0 +1,6 @@
+@Wema.Microservice_HostAddress = http://localhost:5159
+
+GET {{Wema.Microservice_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

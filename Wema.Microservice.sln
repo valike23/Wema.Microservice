@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35312.102
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Wema.Microservice", "Wema.Microservice.csproj", "{716DF7D9-A11D-41E4-B5E3-6207C69D6C29}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Wema.Microservice.Tests", "..\Wema.Microservice.Tests\Wema.Microservice.Tests.csproj", "{139547FC-A4DE-4125-8EEC-E1364944032A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{716DF7D9-A11D-41E4-B5E3-6207C69D6C29}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{716DF7D9-A11D-41E4-B5E3-6207C69D6C29}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{716DF7D9-A11D-41E4-B5E3-6207C69D6C29}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{716DF7D9-A11D-41E4-B5E3-6207C69D6C29}.Release|Any CPU.Build.0 = Release|Any CPU
+		{139547FC-A4DE-4125-8EEC-E1364944032A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{139547FC-A4DE-4125-8EEC-E1364944032A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{139547FC-A4DE-4125-8EEC-E1364944032A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{139547FC-A4DE-4125-8EEC-E1364944032A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {11D4DE46-E089-49B2-B282-F5598766DE59}
+	EndGlobalSection
+EndGlobal
